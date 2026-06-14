@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-green: #42C48B;
+  --brand-dark: #2FAE78;
+  --brand-navy: #0B1725;
+  --brand-navy-light: #112236;
+  --brand-navy-mid: #0F1E30;
+  --surface-light: #F8FAFC;
+  --text-dark: #111827;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--brand-navy);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--brand-navy); }
+::-webkit-scrollbar-thumb { background: var(--brand-green); border-radius: 3px; }
+
+/* Glass Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(66, 196, 139, 0.15);
+  border-radius: 16px;
+}
+
+.glass-card-dark {
+  background: rgba(11, 23, 37, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(66, 196, 139, 0.1);
+  border-radius: 16px;
+}
+
+/* Brand Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #42C48B, #2FAE78);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Brand Gradient BG */
+.gradient-bg {
+  background: linear-gradient(135deg, #42C48B, #2FAE78);
+}
+
+/* Glow Effect */
+.glow-green {
+  box-shadow: 0 0 30px rgba(66, 196, 139, 0.4);
+}
+
+/* Section Padding */
+.section-padding {
+  padding: 100px 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+}
+
+/* Swiper Custom */
+.swiper-pagination-bullet {
+  background: rgba(66,196,139,0.4) !important;
+}
+.swiper-pagination-bullet-active {
+  background: #42C48B !important;
+}
+
+/* Marquee */
+.marquee-container {
+  overflow: hidden;
+  display: flex;
+}
+.marquee-track {
+  display: flex;
+  animation: marquee 30s linear infinite;
+  white-space: nowrap;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
